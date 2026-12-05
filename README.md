@@ -16,7 +16,7 @@ Basta copiar o link do arquivo ou da pasta compartilhada, abrir o script e escol
 
 1. Baixe o arquivo **`Baixar_GDrive.bat`** deste repositório e salve em qualquer pasta do seu PC.
 2. Copie o link do arquivo ou da pasta do Google Drive (`Ctrl+C`).
-3. Dê dois cliques em **`BaixarDrive.bat`**.
+3. Dê dois cliques em **`Baixar_GDrive.bat`**.
    * *No primeiro uso, aguarde alguns segundos enquanto ele configura o `rclone` e faça login na janela do navegador que abrir para liberar o acesso ao Drive.*
 4. Aperte **Enter** para confirmar o link detectado no seu `Ctrl+C` (ou cole outro link).
 5. Se for uma pasta, selecione na janela que abrir quais arquivos deseja baixar e clique em **OK**.
